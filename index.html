@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Bitcount+Grid+Double:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  <title>Frontend Mentor | Age calculator app</title>
+
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="upper-container">
+        <div class="day-container">
+          <p class="day-txt txt">DAY</p>
+          <input id="day-input" type="number" placeholder="DD">
+          <p class="day-error"></p>
+        </div>
+        <div class="month-container">
+          <p class="month-txt txt">MONTH</p>
+          <input id="month-input" type="number" placeholder="MM">
+          <p class="month-error"></p>
+        </div>
+        <div class="year-container">
+          <p class="year-txt txt">YEAR</p>
+          <input id="year-input" type="number" placeholder="YYYY">
+          <p class="year-error"></p>
+        </div>
+    </div>
+
+    <div class="lower-container">
+      <img src="./assets/images/icon-arrow.svg" id="calculate" alt="">
+      <div class="lower">
+        <p id="year" class="value">--</p>
+        <p class="lower-txt">years</p>
+      </div>
+      <div class="lower">
+        <p id="month" class="value">--</p>
+        <p class="lower-txt">months</p>
+      </div>
+      <div class="lower">
+        <p id="days" class="value">--</p>
+        <p class="lower-txt">days</p>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+<script src="script.js"></script>
+</html>
